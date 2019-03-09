@@ -1,0 +1,1 @@
+Disponibilizo aqui artigos que escrevi compartilhando meus conhecimentos e experiência sobre a aplicação da agilidade e devops. Acesse para visualizar estes artigos: https://medium.com/@anacgrossi
